@@ -1,0 +1,36 @@
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+build/
+*.tsbuildinfo
+
+# Переменные окружения (секреты не коммитим!)
+.env
+.env.local
+.env.*.local
+
+# Prisma: сгенерированный клиент
+backend/src/generated/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Логи и кэш
+*.log
+npm-debug.log*
+.vite/
+
+# Конфиги локальных AI-агентов (внутри могут быть API-ключи)
+.continue/
+
+# Редакторы и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
